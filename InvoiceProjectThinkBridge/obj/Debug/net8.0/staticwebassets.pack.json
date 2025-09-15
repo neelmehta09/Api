@@ -1,0 +1,33 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\Dell\\source\\repos\\InvoiceProjectThinkBridge\\InvoiceProjectThinkBridge\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\source\\repos\\InvoiceProjectThinkBridge\\InvoiceProjectThinkBridge\\wwwroot\\script.js",
+      "PackagePath": "staticwebassets\\script.js"
+    },
+    {
+      "Id": "C:\\Users\\Dell\\source\\repos\\InvoiceProjectThinkBridge\\InvoiceProjectThinkBridge\\wwwroot\\styles.css",
+      "PackagePath": "staticwebassets\\styles.css"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.InvoiceProjectThinkBridge.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.InvoiceProjectThinkBridge.props",
+      "PackagePath": "build\\InvoiceProjectThinkBridge.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.InvoiceProjectThinkBridge.props",
+      "PackagePath": "buildMultiTargeting\\InvoiceProjectThinkBridge.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.InvoiceProjectThinkBridge.props",
+      "PackagePath": "buildTransitive\\InvoiceProjectThinkBridge.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

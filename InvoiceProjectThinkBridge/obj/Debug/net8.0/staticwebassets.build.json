@@ -1,0 +1,77 @@
+{
+  "Version": 1,
+  "Hash": "eiOxc0XGYQqiu7BG7Tchqu1yZ0A4+QdeivptxkxB0vQ=",
+  "Source": "InvoiceProjectThinkBridge",
+  "BasePath": "_content/InvoiceProjectThinkBridge",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "InvoiceProjectThinkBridge\\wwwroot",
+      "Source": "InvoiceProjectThinkBridge",
+      "ContentRoot": "C:\\Users\\Dell\\source\\repos\\InvoiceProjectThinkBridge\\InvoiceProjectThinkBridge\\wwwroot\\",
+      "BasePath": "_content/InvoiceProjectThinkBridge",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\Dell\\source\\repos\\InvoiceProjectThinkBridge\\InvoiceProjectThinkBridge\\wwwroot\\index.html",
+      "SourceId": "InvoiceProjectThinkBridge",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\source\\repos\\InvoiceProjectThinkBridge\\InvoiceProjectThinkBridge\\wwwroot\\",
+      "BasePath": "_content/InvoiceProjectThinkBridge",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\source\\repos\\InvoiceProjectThinkBridge\\InvoiceProjectThinkBridge\\wwwroot\\script.js",
+      "SourceId": "InvoiceProjectThinkBridge",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\source\\repos\\InvoiceProjectThinkBridge\\InvoiceProjectThinkBridge\\wwwroot\\",
+      "BasePath": "_content/InvoiceProjectThinkBridge",
+      "RelativePath": "script.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\script.js"
+    },
+    {
+      "Identity": "C:\\Users\\Dell\\source\\repos\\InvoiceProjectThinkBridge\\InvoiceProjectThinkBridge\\wwwroot\\styles.css",
+      "SourceId": "InvoiceProjectThinkBridge",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Dell\\source\\repos\\InvoiceProjectThinkBridge\\InvoiceProjectThinkBridge\\wwwroot\\",
+      "BasePath": "_content/InvoiceProjectThinkBridge",
+      "RelativePath": "styles.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\styles.css"
+    }
+  ]
+}

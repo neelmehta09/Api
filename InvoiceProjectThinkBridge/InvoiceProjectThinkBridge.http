@@ -1,0 +1,6 @@
+@InvoiceProjectThinkBridge_HostAddress = http://localhost:5278
+
+GET {{InvoiceProjectThinkBridge_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
